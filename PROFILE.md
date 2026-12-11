@@ -1,1 +1,1 @@
-Cześć!
+Welcome to my GitHub profile!
